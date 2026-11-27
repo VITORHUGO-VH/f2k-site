@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Contato | F2K</title>
+<meta name="description" content="Fale com a F2K: orçamentos, envio de arquivos e dúvidas técnicas.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="notice">Prévia do site. Trechos marcados em <span class="ph">verde tracejado</span> são suposições a confirmar com a F2K.</div>
+
+<header class="top" id="top">
+ <div class="in">
+  <a class="logo" href="index.html" aria-label="F2K, início"><img src="img/logo-branco.png" alt="F2K"></a>
+  <nav id="nav"><a href="index.html">Início</a><a href="quem-somos.html">Quem somos</a><a href="solucoes.html">Soluções</a><a href="explica.html">F2K Explica</a><a href="contato.html" class=cur aria-current=page>Contato</a></nav>
+  <a class="btn pri sm" href="contato.html">Enviar arquivo</a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+ </div>
+</header>
+
+<main>
+<section class="phero"><img src="img/topo-contato.jpg" alt="" aria-hidden="true"><span class="reg br" style="color:#fff"><i></i></span>
+ <div class="in"><div class="tag" style="color:#cfd2cf">Contato</div><h1>Conecte-se com a F2K<span class="dot"></span></h1><p>Orçamento, envio de arquivo ou uma dúvida técnica: fale com quem entende de clichê.</p></div></section>
+<div class="crumbs"><div class="in"><span>Você está aqui:</span><a href="index.html">Início</a><span class="sep">»</span><span>Contato</span></div></div>
+
+<section class="band light">
+ <div class="in ct">
+  <div>
+   <h2><span class="ct-dots" aria-hidden="true"></span>Chame a gente sempre que precisar!</h2>
+   <p class="intro">Para falar com a F2K, basta preencher o formulário desta página. Se preferir, chame no WhatsApp ou mande uma mensagem nas nossas redes sociais. <b>E aí, vamos conversar?</b></p>
+   <div class="socials"><a href="#" aria-label="Instagram" title="Instagram (link a confirmar)"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a><a href="#" aria-label="LinkedIn" title="LinkedIn (link a confirmar)"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h3.8v1.6c.6-1 1.9-1.9 3.7-1.9 3.4 0 4 2.2 4 5V20h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V20h-4z" fill="currentColor"/></svg></a><a href="#" aria-label="WhatsApp" title="WhatsApp (link a confirmar)"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z" fill="currentColor"/></svg></a></div>
+   <dl class="info" style="border-color:var(--line-l);margin-top:36px">
+    <div style="border-color:var(--line-l)"><dt style="color:var(--mut-l)">WhatsApp</dt><dd><span class="ph">(00) 00000-0000</span></dd></div>
+    <div style="border-color:var(--line-l)"><dt style="color:var(--mut-l)">E-mail</dt><dd><span class="ph">contato@f2k.com.br</span></dd></div>
+    <div style="border-color:var(--line-l)"><dt style="color:var(--mut-l)">Horário</dt><dd><span class="ph">Seg a sex, 8h às 18h</span></dd></div>
+   </dl>
+  </div>
+  <form data-preview>
+   <input name="nome" required placeholder="Seu nome" aria-label="Seu nome" autocomplete="name">
+   <input name="empresa" placeholder="Empresa" aria-label="Empresa" autocomplete="organization">
+   <input name="email" type="email" required placeholder="Seu e-mail" aria-label="Seu e-mail" autocomplete="email">
+   <input name="tel" type="tel" placeholder="Telefone com DDD" aria-label="Telefone com DDD" autocomplete="tel">
+   <label>Com qual área deseja falar?<select name="area"><option>Selecione</option><option>Comercial e orçamentos</option><option>Atendimento e pré-impressão</option><option>Financeiro</option><option>Outro assunto</option></select></label>
+   <label>Tipo de empresa<select name="tipo"><option>Selecione</option><option>Convertedor de embalagem</option><option>Gráfica de rótulos e etiquetas</option><option>Dono de marca</option><option>Agência</option><option>Outro</option></select></label>
+   <textarea class="full" name="msg" placeholder="Mensagem. Se for orçamento, conte a máquina, o substrato e o prazo." aria-label="Mensagem"></textarea>
+   <label class="full">Arquivo (opcional)<input type="file" style="border-radius:14px"></label>
+   <button class="btn blk" type="submit">Enviar mensagem »</button>
+   <p class="ok" hidden></p>
+  </form>
+ </div>
+</section>
+<section class="band white">
+ <div class="in">
+  <div class="head"><div class="tag">Onde estamos</div><h2>Venha conhecer a F2K.</h2><p>Atendemos clientes de <span class="ph">Goiás e de todo o Brasil</span>, com envio de clichês para a sua empresa.</p></div>
+  <div class="units">
+   <div class="unit-c"><h3>F2K · Matriz</h3><p><span class="ph">Rua Exemplo, 000</span><br><span class="ph">Bairro</span><br><span class="ph">CEP 00000-000, Cidade/GO</span><b class="ph">(00) 0000-0000</b></p></div>
+   <div class="unit-c"><h3>Horário de atendimento</h3><p><span class="ph">Segunda a sexta, das 8h às 18h</span><br>Arquivos recebidos fora do horário entram na fila do próximo dia útil.</p></div>
+   <div class="unit-c"><h3>Envio de arquivos</h3><p>Pelo formulário acima, pelo WhatsApp ou pelo e-mail <span class="ph">arquivos@f2k.com.br</span>.<br><a href="index.html#envio" style="color:var(--preto);font-weight:500">Confira o checklist antes de enviar »</a></p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer class="band dark">
+ <div class="in">
+  <div class="foot v2">
+   <div><img src="img/logo-branco.png" alt="F2K"><p style="color:var(--mut-d);margin-top:16px;max-width:34ch;font-size:15px">A Clicheria Inteligente. Pré-impressão de alta precisão para flexografia, desde 1990, com a mesma equipe da Fotogravura 2000.</p></div>
+   <div><h4>Menu</h4><ul><li><a href="index.html">Início</a></li><li><a href="quem-somos.html">Quem somos</a></li><li><a href="solucoes.html">Soluções</a></li><li><a href="explica.html">F2K Explica</a></li><li><a href="contato.html">Contato</a></li><li><a href="index.html#calculadora">Calculadora</a></li></ul></div>
+   <div><h4>Contato</h4><p class="sm">Utilize nossos canais:</p><span class="big ph">(00) 00000-0000</span><p class="sm" style="margin-top:8px"><span class="ph">contato@f2k.com.br</span></p><p class="sm">Instagram @f2k</p></div>
+   <div><h4>Conecte-se</h4><p class="sm">Receba os conteúdos do F2K Explica no seu e-mail.</p>
+    <form class="nl" data-preview="news"><input name="email" type="email" placeholder="Seu e-mail" aria-label="Seu e-mail"><button class="btn pri sm" type="submit">Quero receber</button><p class="ok" hidden></p></form></div>
+  </div>
+  <div class="legal"><span>© 2026 F2K, antiga Fotogravura 2000. <span class="ph">CNPJ 00.000.000/0001-00</span></span><span>Política de privacidade</span></div>
+ </div>
+</footer>
+<a class="wa" href="contato.html" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+<script src="assets/blog.js"></script>
+<script src="assets/site.js"></script>
+
+</body>
+</html>
