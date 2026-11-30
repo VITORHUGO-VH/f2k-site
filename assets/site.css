@@ -661,3 +661,6 @@ footer{border-top:1px solid var(--line-d)}
 @media (hover:none){.ig-hover{display:none}}
 @media (prefers-reduced-motion:reduce){.ig-tile img{transition:none}}
 main{overflow-x:clip}
+/* Título do topo nunca invade o menu em telas baixas */
+.slide h1{font-size:clamp(44px,min(7.6vw,9.5svh),108px);max-width:14ch}
+@media (max-height:760px) and (min-width:641px){.slide{padding-bottom:180px}}
