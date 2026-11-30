@@ -5,21 +5,38 @@ const onS=()=>top&&top.classList.toggle('solid',scrollY>40||top.classList.contai
 addEventListener('scroll',onS,{passive:true});onS();
 if(menu)menu.addEventListener('click',()=>{const o=top.classList.toggle('open');menu.setAttribute('aria-expanded',o);onS()});
 
-/* Carrosséis */
-document.querySelectorAll('[data-car]').forEach(car=>{
- const tr=car.querySelector('.track'),cards=[...tr.children],dots=car.querySelector('.dots');
- if(!cards.length)return;
- const per=()=>Math.max(1,Math.round(tr.clientWidth/(cards[0].getBoundingClientRect().width+24)));
- const pages=()=>Math.max(1,cards.length-per()+1);
- const idx=()=>{let b=0,bd=1e9;cards.forEach((c,i)=>{const d=Math.abs(c.offsetLeft-cards[0].offsetLeft-tr.scrollLeft);if(d<bd){bd=d;b=i}});return b};
- const go=i=>{i=Math.max(0,Math.min(pages()-1,i));tr.scrollTo({left:cards[i].offsetLeft-cards[0].offsetLeft,behavior:'smooth'})};
- const upd=()=>{const i=idx();if(dots)[...dots.children].forEach((d,j)=>d.classList.toggle('on',j===Math.min(i,pages()-1)));const p=car.querySelector('.prev'),n=car.querySelector('.next');if(p)p.disabled=i<=0;if(n)n.disabled=i>=pages()-1};
- const build=()=>{if(dots){dots.innerHTML=[...Array(pages())].map((_,i)=>`<button type="button" aria-label="Ir para ${i+1}"></button>`).join('');[...dots.children].forEach((d,i)=>d.onclick=()=>go(i))}upd()};
- let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60)},{passive:true});
- car.querySelector('.prev')?.addEventListener('click',()=>go(idx()-1));
- car.querySelector('.next')?.addEventListener('click',()=>go(idx()+1));
- new ResizeObserver(build).observe(tr);
-});
+/* Carrosséis infinitos (as setas nunca travam; data-auto="ms" faz passar sozinho)
+   Iniciados no DOMContentLoaded porque alguns cards são criados pelos scripts da própria página. */
+const initCar=car=>{
+ const tr=car.querySelector('.track'),real=[...tr.children],n=real.length,dots=car.querySelector('.dots');
+ if(!n||car.dataset.ready)return;car.dataset.ready=1;
+ real.forEach(c=>{const k=c.cloneNode(true);k.setAttribute('aria-hidden','true');k.querySelectorAll('a,button,summary').forEach(x=>x.tabIndex=-1);tr.appendChild(k)});
+ const all=[...tr.children];
+ const step=()=>all[1].offsetLeft-all[0].offsetLeft||1;
+ const pos=()=>Math.round(tr.scrollLeft/step());
+ const jump=i=>{tr.style.scrollSnapType='none';tr.scrollLeft=i*step();tr.offsetHeight;tr.style.scrollSnapType=''};
+ const to=i=>tr.scrollTo({left:i*step(),behavior:'smooth'});
+ const norm=()=>{const p=pos();if(p>=n)jump(p-n)};
+ const next=()=>{let p=pos();if(p>=n){jump(p-n);p-=n}to(p+1)};
+ const prev=()=>{let p=pos();if(p<=0){jump(n);p=n}to(p-1)};
+ if(dots){dots.innerHTML=real.map((_,i)=>`<button type="button" aria-label="Ir para o card ${i+1}"></button>`).join('');[...dots.children].forEach((d,i)=>d.onclick=()=>{norm();to(i);restart()})}
+ const upd=()=>{if(dots)[...dots.children].forEach((d,j)=>d.classList.toggle('on',j===pos()%n))};
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{norm();upd()},140)},{passive:true});
+ car.querySelector('.prev')?.addEventListener('click',()=>{prev();restart()});
+ car.querySelector('.next')?.addEventListener('click',()=>{next();restart()});
+ /* passagem automática */
+ const ms=+car.dataset.auto||0;let timer=null,hold=false;
+ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const start=()=>{stop();if(ms&&!reduce)timer=setInterval(()=>{if(!hold&&!document.hidden)next()},ms)};
+ const stop=()=>{clearInterval(timer);timer=null};
+ function restart(){if(ms)start()}
+ car.addEventListener('mouseenter',()=>hold=true);car.addEventListener('mouseleave',()=>hold=false);
+ car.addEventListener('focusin',()=>hold=true);car.addEventListener('focusout',()=>hold=false);
+ tr.addEventListener('touchstart',()=>{hold=true},{passive:true});tr.addEventListener('touchend',()=>{hold=false;restart()},{passive:true});
+ upd();start();
+};
+const initAll=()=>document.querySelectorAll('[data-car]').forEach(initCar);
+document.readyState==='loading'?document.addEventListener('DOMContentLoaded',initAll):setTimeout(initAll);
 
 /* Formulários de prévia (ainda não enviam nada) */
 document.querySelectorAll('form[data-preview]').forEach(f=>{
