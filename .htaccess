@@ -1,0 +1,11 @@
+# Site em ajustes: protegido por senha. Para liberar ao público, apague este bloco (até a linha "fim da senha").
+AuthType Basic
+AuthName "F2K - site em ajustes"
+AuthUserFile /home/u493009661/domains/f2kclicheria.com.br/public_html/.htpasswd
+Require valid-user
+# fim da senha
+
+# Nunca servir os arquivos de configuração
+<FilesMatch "^\.ht">
+  Require all denied
+</FilesMatch>
