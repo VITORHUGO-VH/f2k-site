@@ -11,6 +11,27 @@ window.RADAR_TEMAS = {
 };
 window.RADAR = [
 {
+ data:'2026-11-27', tema:'tecnologia',
+ titulo:'Caixa de bolo em papelão ondulado leva prêmios internacionais de flexografia',
+ resumo:'Uma caixa de bolo em papelão ondulado, feita pela finlandesa Adara Pakkaus para a Boulangerie Marco, venceu sua categoria e o prêmio principal (Supreme Award) do FlexoTech, em Londres. Antes disso, a mesma peça já tinha levado ouro e Best of Show no prêmio de excelência da FTA, nos Estados Unidos, impressa com lineatura de 62 linhas por centímetro.',
+ porque:'Mostra que o ondulado impresso em flexo pode chegar a um nível de detalhe que antes se associava a outros processos, desde que arquivo, clichê e máquina estejam bem acertados.',
+ fonte:'packaging journal', url:'https://packaging-journal.de/en/tortenschachtel-made-from-corrugated-cardboard-wins-flexodruck-awards/'
+},
+{
+ data:'2026-11-27', tema:'sustentabilidade',
+ titulo:'Projeto europeu reúne 11 parceiros para criar embalagens alinhadas ao PPWR',
+ resumo:'O projeto SABOR, com apoio da União Europeia, junta 11 organizações da Holanda, Espanha e Suécia para desenvolver embalagens de alimentos com material reciclado, incluindo filmes flexíveis de PEAD reciclado, PP reciclado e estruturas multicamada à base de fibra. O trabalho vai até dezembro de 2028 e prevê também um sistema de rastreabilidade que liga cada embalagem a um registro digital por meio de identificadores impressos.',
+ porque:'Filme reciclado e códigos impressos para rastreio são duas coisas que mexem direto na impressão, porque o substrato muda o comportamento da tinta e o código precisa sair legível em qualquer tiragem.',
+ fonte:'Packaging Europe', url:'https://www.packagingeurope.com/partners-aims-to-develop-ppwr-ready-packaging-in-new-eu-backed-project/'
+},
+{
+ data:'2026-11-27', tema:'setor',
+ titulo:'As regras de embalagem que pesam em 2027',
+ resumo:'Um levantamento da Packaging Gateway reúne as normas que devem orientar o setor no próximo ano. O regulamento europeu de embalagens (PPWR) já vale desde 12 de agosto de 2026, junto com os limites de PFAS para embalagens em contato com alimentos, e nos Estados Unidos sete estados já têm leis de responsabilidade estendida do produtor para embalagens.',
+ porque:'Quem exporta, ou fornece para marcas que exportam, vai sentir essas exigências na escolha de materiais e tintas, e quanto antes isso entrar na conversa com o cliente, menos retrabalho lá na frente.',
+ fonte:'Packaging Gateway', url:'https://www.packaging-gateway.com/features/the-packaging-regulations-that-matter-in-2027/'
+},
+{
  data:'2026-11-26', tema:'mercado',
  titulo:'Gráficas do Nordeste apostam em embalagens, rótulos e flexografia',
  resumo:'Reportagem sobre a indústria gráfica do Rio Grande do Norte mostra empresas diversificando a produção e destaca o crescimento de embalagens, rótulos, etiquetas e flexografia na região, especialmente em Pernambuco e no Ceará. Um dos desafios citados é o de clientes que chegam com artes criadas em aplicativos de IA que nem sempre estão prontas para impressão.',
