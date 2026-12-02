@@ -10,7 +10,7 @@
 window.F2K_IG = {
  usuario: 'fotogravura2000',
  perfil: 'https://www.instagram.com/fotogravura2000/',
- feedUrl: '', /* ex.: 'https://feeds.behold.so/SEU-ID' */
+ feedUrl: 'https://feeds.behold.so/nRs1mo8roOnDmYAR2gaG', /* ex.: 'https://feeds.behold.so/SEU-ID' */
  posts: [
   {img:'img/ig-o-que-e-o-cliche.jpg', tipo:'carrossel', legenda:'Agora vai o essencial: o que é, afinal, o clichê? Arraste para entender do relevo à impressora.'},
   {img:'img/ig-compensacao.jpg', tipo:'post', legenda:'A arte do clichê é um pouquinho menor que a da embalagem, e isso é de propósito.'},
