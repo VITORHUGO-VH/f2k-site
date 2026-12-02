@@ -11,6 +11,27 @@ window.RADAR_TEMAS = {
 };
 window.RADAR = [
 {
+ data:'2026-12-02', tema:'mercado',
+ titulo:'Mercado de tintas de impressão deve crescer puxado pelas embalagens',
+ resumo:'Um levantamento da Maximize Market Research estima que o mercado global de tintas de impressão saia de US$ 27,07 bilhões em 2026 para US$ 42,92 bilhões em 2034, com as embalagens sustentando a demanda e as tintas à base d\'água à frente entre os tipos de produto. A matéria lembra também que a transição da Portaria Alemã de Tintas de Impressão termina em 31 de dezembro de 2026.',
+ porque:'Quem imprime embalagem de alimento com destino à Europa tem nesse fim de ano um bom momento para conferir com o fornecedor de tinta se a formulação está em dia, e o avanço da tinta à base d\'água reforça a importância de usar o clichê certo para cada sistema de tinta.',
+ fonte:'Pulpapernews', url:'https://www.pulpapernews.com/20261202/18447/printing-inks-maket-undergoing-major-shift'
+},
+{
+ data:'2026-12-01', tema:'sustentabilidade',
+ titulo:'Holanda vai incluir garrafas de suco e laticínios no sistema de depósito',
+ resumo:'A Verpact, gestora do sistema de depósito e retorno da Holanda, vai estender a cobrança de depósito às garrafas plásticas de suco e de laticínios, com início previsto para 1º de janeiro de 2028 e implantação gradual ao longo de 2027. A mudança deve somar cerca de 200 milhões de embalagens por ano às aproximadamente 4,5 bilhões que já fazem parte do sistema.',
+ porque:'Embalagem que entra em sistema de depósito em geral passa a exigir marcação específica no rótulo, então esse tipo de regra acaba chegando na arte e no clichê de quem imprime para essas marcas.',
+ fonte:'Packaging Europe', url:'https://www.packagingeurope.com/the-netherlands-introduces-juice-and-dairy-bottles-to-deposit-return-scheme/'
+},
+{
+ data:'2026-12-01', tema:'sustentabilidade',
+ titulo:'Calendário do Advento da Cadbury muda para facilitar a reciclagem',
+ resumo:'A Mondelēz redesenhou o lacre e otimizou o alumínio do calendário do Advento Cadbury de 90 g, para que o papelão, a folha e a bandeja plástica sejam separados com mais facilidade e possam ir para a reciclagem. As instruções de separação vêm impressas no verso da embalagem.',
+ porque:'Instrução de descarte impressa virou parte do projeto da embalagem, e esse texto pequeno precisa sair legível na tiragem inteira, o que começa num arquivo bem fechado e num clichê com boa definição de letras finas.',
+ fonte:'Packaging Europe', url:'https://www.packagingeurope.com/mondelez-adapts-cadbury-advent-calendar-to-support-recycling/'
+},
+{
  data:'2026-11-27', tema:'tecnologia',
  titulo:'Caixa de bolo em papelão ondulado leva prêmios internacionais de flexografia',
  resumo:'Uma caixa de bolo em papelão ondulado, feita pela finlandesa Adara Pakkaus para a Boulangerie Marco, venceu sua categoria e o prêmio principal (Supreme Award) do FlexoTech, em Londres. Antes disso, a mesma peça já tinha levado ouro e Best of Show no prêmio de excelência da FTA, nos Estados Unidos, impressa com lineatura de 62 linhas por centímetro.',
