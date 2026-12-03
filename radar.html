@@ -67,14 +67,14 @@
 const T=RADAR_TEMAS, fd=d=>{const[y,m,dd]=d.split('-');return dd+'/'+m+'/'+y};
 const ext='target="_blank" rel="noopener"';
 const f=RADAR[0];
-document.getElementById('rd-feat').innerHTML=`<article class="rd-feat"><img src="${T[f.tema].img}" alt=""><div class="box"><div class="rd-meta"><span class="t">${T[f.tema].nome}</span><span class="d">${fd(f.data)}</span></div><h2>${f.titulo}</h2><p>${f.resumo}</p><div class="rd-why"><b>Por que importa</b>${f.porque}</div><a class="rd-src" href="${f.url}" ${ext} style="color:#fff">Ler na fonte: ${f.fonte} &#8599;</a></div></article>`;
+document.getElementById('rd-feat').innerHTML=`<article class="rd-feat"><img src="${f.img||T[f.tema].img}" alt=""><div class="box"><div class="rd-meta"><span class="t">${T[f.tema].nome}</span><span class="d">${fd(f.data)}</span></div><h2>${f.titulo}</h2><p>${f.resumo}</p><div class="rd-why"><b>Por que importa</b>${f.porque}</div><a class="rd-src" href="${f.url}" ${ext} style="color:#fff">Ler na fonte: ${f.fonte} &#8599;</a></div></article>`;
 document.getElementById('rd-side').innerHTML=RADAR.slice(1,5).map((n,k)=>`<a href="#n-${k+1}"><div class="rd-meta"><span class="t">${T[n.tema].nome}</span><span class="d">${fd(n.data)}</span></div><b>${n.titulo}</b></a>`).join('');
 const temas=['todos',...new Set(RADAR.map(n=>n.tema))];let cur='todos';
 const flt=document.getElementById('rd-filter');
 const draw=()=>{
  const items=RADAR.map((n,i)=>({...n,i})).filter(n=>cur==='todos'||n.tema===cur);
  const seen=new Set();
- document.getElementById('rd-list').innerHTML=`<div class="rd-grid">${items.map(n=>{const first=!seen.has(n.data);seen.add(n.data);return `${first?`<span id="${n.data}" style="position:absolute"></span>`:''}<article class="rd-card" id="n-${n.i}"><div class="pic"><img src="${T[n.tema].img}" alt="" loading="lazy"></div><div class="b"><div class="rd-meta"><span class="t">${T[n.tema].nome}</span><span class="d">${fd(n.data)}</span></div><h4>${n.titulo}</h4><p>${n.resumo}</p><div class="rd-why"><b>Por que importa</b>${n.porque}</div><a class="rd-src" href="${n.url}" ${ext}>Ler na fonte: ${n.fonte} &#8599;</a></div></article>`}).join('')}</div>`;
+ document.getElementById('rd-list').innerHTML=`<div class="rd-grid">${items.map(n=>{const first=!seen.has(n.data);seen.add(n.data);return `${first?`<span id="${n.data}" style="position:absolute"></span>`:''}<article class="rd-card" id="n-${n.i}"><div class="pic"><img src="${n.img||T[n.tema].img}" alt="" loading="lazy"></div><div class="b"><div class="rd-meta"><span class="t">${T[n.tema].nome}</span><span class="d">${fd(n.data)}</span></div><h4>${n.titulo}</h4><p>${n.resumo}</p><div class="rd-why"><b>Por que importa</b>${n.porque}</div><a class="rd-src" href="${n.url}" ${ext}>Ler na fonte: ${n.fonte} &#8599;</a></div></article>`}).join('')}</div>`;
  flt.innerHTML=temas.map(t=>`<button type="button" data-t="${t}" class="${t===cur?'on':''}">${t==='todos'?'Todos':T[t].nome}</button>`).join('');
  [...flt.children].forEach(b=>b.onclick=()=>{cur=b.dataset.t;draw()});
 };
