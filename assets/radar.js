@@ -11,28 +11,28 @@ window.RADAR_TEMAS = {
 };
 window.RADAR = [
 {
- data:'2026-12-02', tema:'setor',
+ data:'2026-12-02', tema:'setor', img:'img/radar/2026-12-02-ue-representante-ppwr.jpg',
  titulo:'União Europeia alivia regra de representante autorizado do PPWR',
  resumo:'Conselho e Parlamento Europeu fecharam um acordo provisório que suspende, até 1º de janeiro de 2032, a obrigação de o produtor de embalagens nomear um representante autorizado em cada país do bloco onde vende. Quem coloca menos de uma tonelada de embalagem por ano num mercado fica isento, e os países ainda podem dispensar microempresas acima desse limite. O acordo ainda precisa ser endossado pelas duas instituições antes da adoção formal.',
  porque:'Para marcas brasileiras que exportam embalagens ou produtos embalados para a Europa, isso tira um custo e uma burocracia do caminho, mas as exigências de material e rotulagem do PPWR continuam valendo e seguem chegando à arte e à impressão.',
  fonte:'Packaging Europe', url:'https://www.packagingeurope.com/eu-council-and-parliament-simplify-ppwrs-authorized-representative-rules/'
 },
 {
- data:'2026-12-02', tema:'sustentabilidade',
+ data:'2026-12-02', tema:'sustentabilidade', img:'img/radar/2026-12-02-garrafa-agua-leve.jpg',
  titulo:'Garrafa de água mineral fica até 31% mais leve com redesenho',
  resumo:'A KEO, do Chipre, trabalhou com a Sidel para redesenhar sua linha de garrafas PET de água mineral nos formatos de 0,5 L a 1,5 L, reduzindo o peso em até 31%. O projeto usou um gargalo mais curto e leve, tampas presas à garrafa e uma nova paletização que aumentou em 10% a carga por palete.',
  porque:'Garrafa mais leve e com menos área costuma levar rótulo menor ou de outro formato, e cada mudança de embalagem desse tipo volta para a pré-impressão como arte nova e clichê novo.',
  fonte:'Packaging Europe', url:'https://www.packagingeurope.com/keo-and-sidel-reduce-pet-water-bottle-weight-by-up-to-31/'
 },
 {
- data:'2026-12-01', tema:'mercado',
+ data:'2026-12-01', tema:'mercado', img:'img/radar/2026-12-01-papeis-embalagem-eua.jpg',
  titulo:'Papéis para embalagem acumulam alta de 4% no ano nos EUA',
  resumo:'O relatório mensal da AF&PA mostra que os embarques de papéis para embalagem nos Estados Unidos ficaram praticamente estáveis em outubro na comparação com outubro de 2025, mas acumulam alta de 4% nos dez primeiros meses do ano. O destaque foi o papel kraft para sacos e sacarias, com alta de 7,5% sobre outubro do ano passado e de 9% no acumulado.',
  porque:'O papel ganhando espaço nas embalagens mexe com a impressão, porque substrato poroso e absorvente pede ajuste de tinta, de anilox e de curva de ganho de ponto no clichê.',
  fonte:'Board Converting News', url:'https://boardconvertingnews.com/afpa-releases-october-2026-packaging-papers-monthly-report/'
 },
 {
- data:'2026-12-01', tema:'tecnologia',
+ data:'2026-12-01', tema:'tecnologia', img:'img/radar/2026-12-01-caixa-pizza-ondulado.jpg',
  titulo:'Caixa de pizza premiada em papelão ondulado entra em produção em escala',
  resumo:'A chinesa Uchampak anunciou que sua caixa de pizza em papelão ondulado, vencedora do Red Dot Award 2026 na categoria embalagem de alimentos, está pronta para produção em volume para redes de restaurantes. Segundo a inscrição no prêmio, o desenho pode reduzir em 20% o uso de material, dispensa abas de encaixe e já vem com respiro integrado.',
  porque:'Caixa de delivery é vitrine da marca, e com menos material e ondas mais finas como a E e a F, a impressão direta no ondulado precisa de clichê bem ajustado para não marcar a onda nem perder detalhe.',
