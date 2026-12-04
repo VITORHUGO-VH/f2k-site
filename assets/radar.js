@@ -11,6 +11,34 @@ window.RADAR_TEMAS = {
 };
 window.RADAR = [
 {
+ data:'2026-12-03', tema:'sustentabilidade',
+ titulo:'Braskem e Valgroup criam embalagem flexível de alimentos com plástico de reciclagem química feito no Brasil',
+ resumo:'As duas empresas desenvolveram uma embalagem flexível para alimentos em que tanto a resina de PP quanto o filme BOPP laminado são produzidos no país, a partir de resíduo plástico pós-consumo que tem poucas opções de reaproveitamento. A resina tem certificação ISCC PLUS pelo método de balanço de massa, e a Valgroup também é certificada na produção do filme e da embalagem final. O foco são snacks, biscoitos, chocolates e massas.',
+ porque:'Para quem imprime, a boa notícia é que o filme de reciclagem química costuma se comportar como o virgem na máquina, então a marca ganha um apelo de circularidade sem obrigar a gráfica a refazer curvas de impressão do zero.',
+ fonte:'Correio', url:'https://correio24horas.com.br/economia/empresas-desenvolvem-primeira-embalagem-flexivel-para-alimentos-100-produzida-no-brasil-a-partir-de-reciclagem-quimica-1226'
+},
+{
+ data:'2026-12-02', tema:'mercado',
+ titulo:'Expedição de papelão ondulado recua 1,9% em outubro, mas cresce por dia útil',
+ resumo:'Segundo a Empapel, o Brasil expediu 384,4 mil toneladas de papelão ondulado em outubro, queda de 1,9% sobre outubro de 2025, num mês que teve um dia útil a menos. Na média por dia útil, a expedição subiu 1,8%, para 14,7 mil toneladas, e o resultado foi o terceiro maior para outubro desde 2005.',
+ porque:'O volume segue alto e o mercado de caixas continua aquecido para o fim de ano, o que mantém a demanda por impressão flexográfica direta no ondulado e por clichês que aguentem tiragens longas.',
+ fonte:'CNN Brasil, via Juruá 24 Horas', url:'https://jurua24horas.com/noticia/expedicao-de-papelao-ondulado-recua-19-em-outubro-aponta-empapel'
+},
+{
+ data:'2026-12-03', tema:'tecnologia',
+ titulo:'Kurz lança cold foil para flexografia de banda estreita',
+ resumo:'A Kurz incluiu na linha Luxor/Alufin o filme de transferência a frio KPW AX, pensado para impressoras flexográficas de banda estreita. Ele aceita sobreimpressão para criar tons metálicos e detalhes finos, funciona em papel e em plástico, de rótulos e sleeves a embalagens flexíveis e tubos laminados, e é aplicado em linha sem grandes mudanças no equipamento. Vem em 10 mícrons, com uma versão de 6 mícrons.',
+ porque:'Cold foil em linha dá efeito metálico sem passar por outra máquina, mas depende de um clichê de adesivo bem gravado e de registro preciso com as cores, porque é ali que o detalhe fino aparece ou se perde.',
+ fonte:'Print Industry News', url:'https://www.printindustry.news/story/53141/news-in-brief-from-the-graphic-arts-industry-december-3-2026'
+},
+{
+ data:'2026-12-01', tema:'tecnologia',
+ titulo:'Convertedora americana de rótulos instala segunda impressora digital híbrida em 18 meses',
+ resumo:'A Northern Label Group, que produz rótulos e embalagens flexíveis em banda estreita para alimentos, bebidas e nutracêuticos, instalou sua segunda Bobst Digital Master 340, um ano e meio depois da primeira. O equipamento reúne em uma só passada impressão digital, foil, serigrafia rotativa, sleeves e acabamento, e a empresa continua operando também suas impressoras flexográficas.',
+ porque:'Mostra como as convertedoras estão combinando digital e flexo, deixando a tiragem curta e personalizada para o digital e as tiragens maiores para a flexo, onde o clichê segue garantindo custo por unidade mais baixo.',
+ fonte:'Label and Narrow Web', url:'https://www.labelandnarrowweb.com/breaking-news/northern-label-grows-with-second-bobst-digital-master-340-press/'
+},
+{
  data:'2026-12-02', tema:'setor', img:'img/radar/2026-12-02-ue-representante-ppwr.jpg',
  titulo:'União Europeia alivia regra de representante autorizado do PPWR',
  resumo:'Conselho e Parlamento Europeu fecharam um acordo provisório que suspende, até 1º de janeiro de 2032, a obrigação de o produtor de embalagens nomear um representante autorizado em cada país do bloco onde vende. Quem coloca menos de uma tonelada de embalagem por ano num mercado fica isento, e os países ainda podem dispensar microempresas acima desse limite. O acordo ainda precisa ser endossado pelas duas instituições antes da adoção formal.',
