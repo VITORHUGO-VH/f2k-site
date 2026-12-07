@@ -11,7 +11,7 @@ window.RADAR_TEMAS = {
 };
 window.RADAR = [
 {
- data:'2026-12-03', tema:'sustentabilidade', img:'img/radar/2026-12-03-reciclagem-quimica-flexivel.jpg',
+ data:'2026-12-03', tema:'sustentabilidade', img:'img/radar/2026-12-03-pao-filme-plastico.jpg',
  titulo:'Braskem e Valgroup criam embalagem flexível de alimentos com plástico de reciclagem química feito no Brasil',
  resumo:'As duas empresas desenvolveram uma embalagem flexível para alimentos em que tanto a resina de PP quanto o filme BOPP laminado são produzidos no país, a partir de resíduo plástico pós-consumo que tem poucas opções de reaproveitamento. A resina tem certificação ISCC PLUS pelo método de balanço de massa, e a Valgroup também é certificada na produção do filme e da embalagem final. O foco são snacks, biscoitos, chocolates e massas.',
  porque:'Para quem imprime, a boa notícia é que o filme de reciclagem química costuma se comportar como o virgem na máquina, então a marca ganha um apelo de circularidade sem obrigar a gráfica a refazer curvas de impressão do zero.',
