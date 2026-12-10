@@ -11,6 +11,27 @@ window.RADAR_TEMAS = {
 };
 window.RADAR = [
 {
+ data:'2026-12-09', tema:'tecnologia', img:'img/radar/2026-12-09-inspecao-rotulos-farma.jpg',
+ titulo:'Rotocon lança rebobinadeiras com inspeção para convertedores de rótulos, uma delas voltada à indústria farmacêutica',
+ resumo:'A Rotocon apresentou as máquinas RSV e RSV-P, que fazem inspeção, corte e rebobinamento de rótulos numa só passada, a até 320 m/min e com tolerância de corte de ±0,2 mm. A RSV sai em 440 mm e 580 mm de largura, e a RSV-P, só em 440 mm, foi pensada para rótulos farmacêuticos e tem um acumulador antes das facas que permite conferir de novo os rótulos trocados antes do corte final.',
+ porque:'Inspeção 100% no acabamento é cada vez mais exigida em rótulo de remédio, e qualquer defeito que vem do clichê, como falha em texto pequeno ou código, aparece ali e vira refugo, então a qualidade da gravação conta desde o começo.',
+ fonte:'Packaging Gateway', url:'https://packaging-gateway.com/news/rotocon-rsv-rsv-p-label-systems'
+},
+{
+ data:'2026-12-08', tema:'setor', img:'img/radar/2026-12-08-ms-logistica-reversa.jpg',
+ titulo:'Mato Grosso do Sul dá mais prazo para 12 mil empresas comprovarem a logística reversa de embalagens',
+ resumo:'O Imasul prorrogou de 30 de dezembro de 2026 para 25 de fevereiro de 2027 o prazo para fabricantes e importadores comprovarem, no sistema Sisrev/MS, a logística reversa das embalagens vendidas no estado em 2024. A convocação lista cerca de 12 mil CNPJs, inclusive de empresas de outros estados identificadas pelo código de barras GTIN dos produtos, e o órgão lembra que a prorrogação não afasta multas previstas na lei ambiental.',
+ porque:'Quando o próprio código de barras da embalagem vira prova de onde o produto foi vendido, a marca passa a cuidar ainda mais da informação impressa, e o código bem legível na tiragem inteira depende de arquivo e clichê bem resolvidos.',
+ fonte:'Campo Grande News', url:'https://www.campograndenews.com.br/brasil/cidades/ms-amplia-prazo-para-12-mil-empresas-comprovarem-reciclagem-de-embalagens'
+},
+{
+ data:'2026-12-08', tema:'tecnologia', img:'img/radar/2026-12-08-impressora-flexo-seis-cores.jpg',
+ titulo:'Convertedora polonesa que só imprimia em digital adota a flexografia para crescer em volume',
+ resumo:'A Makuch Label, da Polônia, instalou uma impressora flexográfica Mark Andy Pro Series ao lado do seu parque digital, para atender pedidos maiores com custo menor sem largar as tiragens curtas. A máquina imprime em seis cores, tem registro automatizado por servomotores e sensores, e segundo a empresa trabalhos que levavam dois ou três dias em várias passadas numa impressora de uma cor agora ficam prontos em poucas horas.',
+ porque:'É o caminho inverso do que muita gente imagina, com uma gráfica digital indo buscar a flexo justamente para ganhar escala, e com seis cores em registro automático o clichê bem gravado passa a ser o que garante que a cor bata de um pedido para o outro.',
+ fonte:'Packaging Gateway', url:'https://packaging-gateway.com/news/makuch-label-mark-andy-press'
+},
+{
  data:'2026-12-03', tema:'sustentabilidade', img:'img/radar/2026-12-03-pao-filme-plastico.jpg',
  titulo:'Braskem e Valgroup criam embalagem flexível de alimentos com plástico de reciclagem química feito no Brasil',
  resumo:'As duas empresas desenvolveram uma embalagem flexível para alimentos em que tanto a resina de PP quanto o filme BOPP laminado são produzidos no país, a partir de resíduo plástico pós-consumo que tem poucas opções de reaproveitamento. A resina tem certificação ISCC PLUS pelo método de balanço de massa, e a Valgroup também é certificada na produção do filme e da embalagem final. O foco são snacks, biscoitos, chocolates e massas.',
