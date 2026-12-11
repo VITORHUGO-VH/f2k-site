@@ -11,6 +11,34 @@ window.RADAR_TEMAS = {
 };
 window.RADAR = [
 {
+ data:'2026-12-11', tema:'sustentabilidade', img:'img/radar/2026-12-11-embalagem-papel-balas.jpg',
+ titulo:'Embalagem de papel para balas e chocolates da Coveris ganha prêmio de sustentabilidade na Áustria',
+ resumo:'A MonoFlexFibre Pure Twist, da Coveris, é uma embalagem à base de papel para balas, pirulitos e chocolates, pensada para substituir o plástico e seguir para a reciclagem junto com o papel. Ela roda nas máquinas de embalar já existentes com pouca ou nenhuma adaptação e levou o Green Packaging Star Award 2026 na categoria de produto ambientalmente amigável, em cerimônia realizada em Viena no fim de novembro.',
+ porque:'Trocar filme plástico por papel em embalagens pequenas muda o jeito como a tinta assenta e o ganho de ponto, então arte e clichê precisam ser ajustados ao novo substrato para manter as cores e os textos finos legíveis.',
+ fonte:'The Packaging Portal', url:'https://www.thepackagingportal.com/industry-news/coveris-wins-green-packaging-star-award-for-paper-based-confectionery-packaging/'
+},
+{
+ data:'2026-12-09', tema:'mercado', img:'img/radar/2026-12-09-flexiveis-terceiro-trimestre.jpg',
+ titulo:'Consumo de embalagens flexíveis cresce no terceiro trimestre, mas a importação ganha espaço no Brasil',
+ resumo:'Segundo a ABIEF, com dados da MaxiQuim, a produção nacional de embalagens plásticas flexíveis somou 569 mil toneladas no terceiro trimestre, 0,8% acima do trimestre anterior e 3% abaixo do mesmo período de 2025. O consumo aparente subiu 0,6%, para 590 mil toneladas, enquanto as importações cresceram 48,8% e chegaram a 7,8% do mercado. A produção com resina reciclada avançou 6,8% e já responde por 5% do volume.',
+ porque:'Com mais embalagem importada disputando espaço, o convertedor nacional precisa competir em prazo e em qualidade de impressão, e um clichê bem resolvido ajuda a acertar a cor mais rápido e a perder menos material no acerto de máquina.',
+ fonte:'Mundo do Plástico', url:'https://mundodoplastico.plasticobrasil.com.br/gestao/consumo-e-importacao-de-embalagens-flexiveis-crescem-no-terceiro-trimestre'
+},
+{
+ data:'2026-12-09', tema:'mercado', img:'img/radar/2026-12-09-mercado-flexo-2031.jpg',
+ titulo:'Flexografia deve voltar a crescer até 2031, puxada pelo papelão ondulado e pelas embalagens flexíveis',
+ resumo:'Um estudo da Smithers projeta que o mercado mundial de impressão flexográfica passe de cerca de US$ 260 bilhões em 2026 para US$ 300 bilhões em 2031, com alta de aproximadamente 3% ao ano em valor e em volume, depois de cinco anos praticamente parados. Papelão ondulado e embalagens flexíveis somam 77% do valor do mercado, e a demanda por chapas e sleeves, que acompanha o volume impresso, começa a se recuperar da queda de 2022 a 2024.',
+ porque:'É um sinal de fôlego para toda a cadeia da flexo, e o próprio estudo cita a alta e a falta de matérias-primas usadas em tintas, chapas e plásticos, o que deixa a previsibilidade de fornecimento e a parceria técnica ainda mais importantes.',
+ fonte:'Labels & Labeling', url:'https://www.labelsandlabeling.com/news/conventional-printing/smithers-forecasts-flexo-rebound'
+},
+{
+ data:'2026-12-09', tema:'tecnologia', img:'img/radar/2026-12-09-tinta-sem-acrilato.jpg',
+ titulo:'Tinta flexográfica à base d\'água e sem acrilato é testada em sacola de papelão ondulado na Alemanha',
+ resumo:'A Siegwerk desenvolveu a linha UniLeaf, de tintas flexográficas à base d\'água para papel e cartão, em que os acrilatos, normalmente de origem petroquímica, foram trocados por polímeros feitos de matérias-primas renováveis. A fabricante de papelão Klingele testou as tintas em produção na fábrica de Grünbach, imprimindo uma sacola de papelão ondulado com alça, e segundo a Siegwerk a secagem consumiu cerca de 15% menos energia do que com a linha anterior, a UniNature.',
+ porque:'Se a tinta nova roda no processo atual sem grandes adaptações, como relatado no teste, a troca fica mais simples para quem imprime papel e ondulado, mas vale sempre validar transferência e ganho de ponto com o clichê e o anilox que já estão em uso.',
+ fonte:'Print Industry News', url:'https://www.printindustry.news/story/53192/new-acrylate-free-flexographic-inks-tested-on-corrugated-cardboard'
+},
+{
  data:'2026-12-09', tema:'tecnologia', img:'img/radar/2026-12-09-inspecao-rotulos-farma.jpg',
  titulo:'Rotocon lança rebobinadeiras com inspeção para convertedores de rótulos, uma delas voltada à indústria farmacêutica',
  resumo:'A Rotocon apresentou as máquinas RSV e RSV-P, que fazem inspeção, corte e rebobinamento de rótulos numa só passada, a até 320 m/min e com tolerância de corte de ±0,2 mm. A RSV sai em 440 mm e 580 mm de largura, e a RSV-P, só em 440 mm, foi pensada para rótulos farmacêuticos e tem um acumulador antes das facas que permite conferir de novo os rótulos trocados antes do corte final.',
